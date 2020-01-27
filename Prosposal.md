@@ -41,16 +41,16 @@ Besides the entry file there will be a two scripts involved:
   This script will handle the logic for updating the columns chart based on user input
 
 ## Implementation Timeline
- #Day 1:
+ ### Day 1:
  Research about how to use D3 and think about logic
  
- #Day 2:
+ ### Day 2:
  Set up the project structure (files) and implementing the calculation logic
 
- #Day 3:
+ ### Day 3:
  Developing the charts
 
- # Day 4: 
+ ### Day 4: 
  Still developing the charts
 
 
