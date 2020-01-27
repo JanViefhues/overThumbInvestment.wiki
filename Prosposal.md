@@ -25,7 +25,7 @@ User is able to:
 - Can change  financing input data while set fields stays static (e.g. only change renter) and see the changes dynamically in chart
 
 ## Wireframes 
-![](https://drive.google.com/drive/folders/1bhyCE8T2a09YjVAyKo0H-rQgqKfK6On5)
+![https://drive.google.com/drive/folders/1bhyCE8T2a09YjVAyKo0H-rQgqKfK6On5](https://drive.google.com/drive/folders/1bhyCE8T2a09YjVAyKo0H-rQgqKfK6On5)
 
 ## Architecture and Technologies
 This project will be implemented with the following technologies:
