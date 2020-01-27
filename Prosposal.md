@@ -25,7 +25,42 @@ User is able to:
 - Can change  financing input data while set fields stays static (e.g. only change renter) and see the changes dynamically in chart
 
 ## Wireframes 
-![](https://drive.google.com/open?id=1rtJeRwxEtsanqHvWLLciwDohnDy9JRki)
+![](https://drive.google.com/drive/folders/1bhyCE8T2a09YjVAyKo0H-rQgqKfK6On5)
+
+## Architecture and Technologies
+This project will be implemented with the following technologies:
+- JavaScript for calculation logic and data input
+- D3 for graph visualisation
+- Webpack to bundle js files
+
+Besides the entry file there will be a two scripts involved:
+- PropertyCalculator.js 
+  This script will handle the logic for updating the necessary elements with the input data from the user and pass 
+  the result to the graph
+- financialStructure.js
+  This script will handle the logic for updating the columns chart based on user input
+
+## Implementation Timeline
+ #Day 1:
+ Research about how to use D3 and think about logic
+ 
+ #Day 2:
+ Set up the project structure (files) and implementing the calculation logic
+
+ #Day 3:
+ Developing the charts
+
+ # Day 4: 
+ Still developing the charts
+
+
+
+
+
+
+
+
+
 
 
 
