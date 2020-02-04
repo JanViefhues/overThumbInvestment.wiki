@@ -1,3 +1,3 @@
 
 
-Explore overThumbInvestment[Live](https://janviefhues.github.io/)
+Explore overThumbInvestment [Live](https://janviefhues.github.io/)
